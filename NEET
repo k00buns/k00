@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>4-Month NEET Study Planner</title>
+<style>
+:root{
+  --bg1: #f6f7ff;
+  --accent1: #6C63FF;
+  --accent2: #FF7AB6;
+  --accent3: #00C2A8;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --glass: rgba(255,255,255,0.6);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;background:linear-gradient(135deg,var(--bg1),#eaf8ff);color:#111;}
+.container{max-width:1100px;margin-left:5%;margin-right:5%;padding:28px 24px;}
+.header{display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(108,99,255,0.18)}
+.title{font-size:1.6rem;font-weight:700;color:var(--accent1)}
+.tag{color:var(--muted);font-size:0.95rem}
+nav.navbar{width:100%;display:flex;justify-content:center}
+.nav-inner{display:flex;gap:12px;background:linear-gradient(90deg,rgba(255,255,255,0.5),rgba(255,255,255,0.35));padding:8px;border-radius:12px;box-shadow:0 6px 20px rgba(15,23,42,0.06);flex-wrap:wrap;justify-content:center}
+.nav-inner a{padding:10px 14px;border-radius:8px;color:var(--accent1);text-decoration:none;font-weight:600}
+.nav-inner a:hover{background:rgba(108,99,255,0.1)}
+.main{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
+.hero{background:linear-gradient(90deg,rgba(108,99,255,0.06),rgba(0,194,168,0.04));padding:20px;border-radius:12px}
+.hero-inner{display:flex;flex-direction:column;gap:14px}
+.hero h2{margin:0;color:var(--accent1)}
+.hero p{margin:0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+.card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 8px 20px rgba(12,18,35,0.06);min-height:88px}
+.card h3{margin:0;font-size:1.05rem;color:var(--accent1)}
+.card p{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.button{background:var(--accent1);color:white;padding:10px 12px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+.button.secondary{background:transparent;color:var(--accent1);border:2px solid rgba(108,99,255,0.12)}
+.section{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(12,18,35,0.06)}
+.section h3{margin-top:0;color:var(--accent1)}
+.flex{display:flex;gap:12px;align-items:center}
+.col{flex:1}
+.form-row{display:flex;gap:8px;flex-wrap:wrap}
+.input,select{padding:10px;border-radius:8px;border:1px solid #e6e9f2;flex:1;min-width:140px}
+.small{font-size:0.95rem;color:var(--muted)}
+.list{list-style:none;padding-left:0;margin:10px 0 0}
+.list li{padding:8px;border-radius:8px;border:1px dashed #eef2ff;margin-bottom:8px;background:linear-gradient(180deg,#fff,#fbfdff)}
+.timer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.time-box{font-weight:800;color:var(--accent2);font-size:1.1rem;background:linear-gradient(90deg,#fff,rgba(255,255,255,0.9));padding:8px 12px;border-radius:8px;border:1px solid #f3e9f7}
+.progress{height:12px;background:#f1f5f9;border-radius:999px;overflow:hidden}
+.progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent1),var(--accent3));width:0%}
+.resources{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.footer .copyright{color:var(--muted)}
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .resources{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  .header{align-items:flex-start}
+  .brand{gap:8px}
+  .title{font-size:1.25rem}
+}
+.white-bg{background:var(--card);padding:16px;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand">
+      <div class="logo">NE</div>
+      <div>
+        <div class="title">NEET in 4 Months</div>
+        <div class="tag">Focused plan, daily routines, and progress tracking</div>
+      </div>
+    </div>
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="nav-inner" role="navigation">
+        <a href="#plan">Plan</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#resources">Resources</a>
+        <a href="#tips">Tips</a>
+        <a href="#tracker">Tracker</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="hero section white-bg">
+      <div class="hero-inner">
+        <h2>4-Month Master Plan</h2>
+        <p>Structured, high-yield strategy to cover syllabus, reinforce concepts, and maximize revision in 16 weeks.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Weeks</h3>
+            <p>16 weeks divided into Foundation, Build, Revision, and Mock phases.</p>
+          </div>
+          <div class="card">
+            <h3>Daily Target</h3>
+            <p>6-10 hours study with focused subject blocks and active recall.</p>
+          </div>
+          <div class="card">
+            <h3>Goal</h3>
+            <p>Finish syllabus, complete 50+ full-length mocks, and refine test-taking skills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan" class="section white-bg">
+      <h3>Generate Your Personalized 4-Month Plan</h3>
+      <div class="form-row">
+        <select id="startMonth" class="input" aria-label="Choose start month">
+          <option value="0">Start Immediately</option>
+          <option value="1">Start 1 Week Later</option>
+          <option value="2">Start 2 Weeks Later</option>
+        </select>
+        <select id="dailyHours" class="input" aria-label="Daily study hours">
+          <option value="6">6 hours/day</option>
+          <option value="7">7 hours/day</option>
+          <option value="8">8 hours/day</option>
+          <option value="9">9 hours/day</option>
+          <option value="10">10 hours/day</option>
+        </select>
+        <button class="button" id="genPlanBtn">Generate Plan</button>
+      </div>
+      <div id="planOutput" style="margin-top:12px"></div>
+    </section>
+
+    <section id="schedule" class="section white-bg">
+      <h3>Weekly Schedule Template</h3>
+      <div class="small">Use this template to structure study blocks. Adjust subject order as needed.</div>
+      <ul class="list" id="scheduleList">
+        <li><strong>Morning (3-4 hrs)</strong> — Theory & concept building (Biology / Physics / Chemistry)</li>
+        <li><strong>Afternoon (2-3 hrs)</strong> — Problem solving / topic-wise questions</li>
+        <li><strong>Evening (1.5-2 hrs)</strong> — Revision / flashcards / MCQs</li>
+        <li><strong>Night (optional)</strong> — Light review and plan next day</li>
+      </ul>
+    </section>
+
+    <section id="resources" class="section white-bg">
+      <h3>Top Resources</h3>
+      <div class="resources">
+        <div>
+          <ul class="list">
+            <li>Standard NCERT textbooks (first pass)</li>
+            <li>One reliable reference per subject</li>
+            <li>Topic-wise question banks</li>
+            <li>Full-length mock series</li>
+          </ul>
+        </div>
+        <div>
+          <ul class="list">
+            <li>Daily revision notes / flashcards</li>
+            <li>Past years NEET papers</li>
+            <li>Timed practice tests</li>
+            <li>Concept videos for quick fixes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tips" class="section white-bg">
+      <h3>Study Tips</h3>
+      <div class="flex">
+        <div class="col">
+          <ul class="list">
+            <li>Focus on high-yield topics first.</li>
+            <li>Active recall and spaced repetition for memory.</li>
+            <li>Simulate exam conditions for mocks.</li>
+            <li>Analyze errors and build topic-wise revision lists.</li>
+          </ul>
+        </div>
+        <div style="min-width:220px">
+          <div class="small">Pomodoro Timer</div>
+          <div class="timer" style="margin-top:8px">
+            <div class="time-box" id="pomTime">25:00</div>
+            <button class="button secondary" id="pomStart">Start</button>
+            <button class="button secondary" id="pomStop">Stop</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tracker" class="section white-bg">
+      <h3>Progress Tracker</h3>
+      <div class="small">Log daily study hours and see progress for 16 weeks.</div>
+      <div style="display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap">
+        <input id="studyDate" class="input" type="date" />
+        <input id="studyHours" class="input" type="number" min="0" max="16" placeholder="Hours" />
+        <button class="button" id="logBtn">Log Hours</button>
+      </div>
+      <div style="margin-top:12px">
+        <div class="small">16-week progress</div>
+        <div class="progress" style="margin-top:6px"><i id="progressBar"></i></div>
+        <div style="margin-top:8px" class="small">Total logged hours: <strong id="totalHours">0</strong></div>
+      </div>
+      <div style="margin-top:12px" id="logList"></div>
+    </section>
+
+    <section id="faq" class="section white-bg">
+      <h3>FAQ</h3>
+      <details style="margin-bottom:8px"><summary style="font-weight:700;color:var(--accent1)">How to prioritize topics?</summary><div class="small" style="margin-top:8px">Focus on NCERT basics, then high-weight chapters and strong problem areas.</div></details>
+      <details style="margin-bottom:8px"><summary style="font-weight:700;color:var(--accent1)">How many mocks?</summary><div class="small" style="margin-top:8px">Aim for 40–60 full-length mocks with review sessions.</div></details>
+      <details style="margin-bottom:8px"><summary style="font-weight:700;color:var(--accent1)">When to revise?</summary><div class="small" style="margin-top:8px">Continuous: daily quick revision; dedicated revision phase in last 5–6 weeks.</div></details>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="small">Built to help you stay focused and consistent.</div>
+    <div class="copyright">© Copyright 2023</div>
+  </footer>
+</div>
+
+<script>
+const genBtn=document.getElementById(genPlanBtn);
+const planOutput=document.getElementById(planOutput);
+genBtn.addEventListener(click,()=>{
+  const startOffset=parseInt(document.getElementById(startMonth).value,10);
+  const dailyHours=parseInt(document.getElementById(dailyHours).value,10);
+  const phases=[
+    {name:Foundation,weeks:5,focus:Concepts + NCERT},
+    {name:Build & Practice,weeks:6,focus:Problem solving + Topic tests},
+    {name:Revision,weeks:3,focus:Fast revision + Weakness fixing},
+    {name:Mocks & Polish,weeks:2,focus:Full mocks + Exam strategy}
+  ];
+  let html=<div class="small">Start offset: +startOffset+ week(s) | Daily target: +dailyHours+ hrs</div><ul class="list" style="margin-top:8px">;
+  let weekStart=1+startOffset;
+  phases.forEach(p=>{
+    html+=<li style="border-left:4px solid rgba(108,99,255,0.14);padding-left:10px"><strong>+p.name+ (+p.weeks+ wk)</strong> — Weeks +weekStart+ to +(weekStart+p.weeks-1)+ — +p.focus+</li>;
+    weekStart+=p.weeks;
+  });
+  html+=</ul>;
+  planOutput.innerHTML=html;
+});
+
+let pomTimer=null;
+let pomSeconds=25*60;
+const pomTimeEl=document.getElementById(pomTime);
+function formatTime(s){const m=Math.floor(s/60);const r=s%60;return String(m).padStart(2,0)+:+String(r).padStart(2,0)}
+function updatePom(){pomTimeEl.textContent=formatTime(pomSeconds)}
+document.getElementById(pomStart).addEventListener(click,()=>{
+  if(pomTimer) return;
+  pomTimer=setInterval(()=>{
+    if(pomSeconds>0){pomSeconds--;updatePom()} else {clearInterval(pomTimer);pomTimer=null;pomSeconds=25*60;updatePom();alert(Pomodoro complete! Take a short break.)}
+  },1000);
+});
+document.getElementById(pomStop).addEventListener(click,()=>{
+  if(pomTimer){clearInterval(pomTimer);pomTimer=null}
+  pomSeconds=25*60;updatePom();
+});
+updatePom();
+
+const logBtn=document.getElementById(logBtn);
+const studyDate=document.getElementById(studyDate);
+const studyHours=document.getElementById(studyHours);
+const logList=document.getElementById(logList);
+const totalHoursEl=document.getElementById(totalHours);
+const progressBar=document.getElementById(progressBar);
+let logs = JSON.parse(localStorage.getItem(neetLogs)||[]);
+function renderLogs(){
+  if(logs.length===0){logList.innerHTML=<div class="small" style="margin-top:8px">No logs yet</div>; totalHoursEl.textContent=0; progressBar.style.width=0%; return;}
+  let total=0;
+  let html=<ul class="list" style="margin-top:8px">;
+  logs.slice().reverse().forEach((l,idx)=>{
+    html+=<li><strong>+l.date+</strong> — +l.hours+ hrs <button style="float:right;background:transparent;border:none;color:var(--accent2);font-weight:700;cursor:pointer" data-i="+idx+">Delete</button></li>;
+    total+=parseFloat(l.hours);
+  });
+  html+=</ul>;
+  logList.innerHTML=html;
+  totalHoursEl.textContent=total;
+  const target=16*7*8;
+  const pct=Math.min(100,Math.round((total/target)*100));
+  progressBar.style.width=pct+%;
+  logList.querySelectorAll(button).forEach(btn=>{
+    btn.addEventListener(click,(e)=>{
+      const i=parseInt(e.target.getAttribute(data-i),10);
+      logs.splice(logs.length-1-i,1);
+      localStorage.setItem(neetLogs,JSON.stringify(logs));
+      renderLogs();
+    });
+  });
+}
+logBtn.addEventListener(click,()=>{
+  const d=studyDate.value;
+  const h=studyHours.value;
+  if(!d||!h||isNaN(h)||h<0){alert(Enter date and valid hours);return}
+  logs.push({date:d,hours:parseFloat(h)});
+  localStorage.setItem(neetLogs,JSON.stringify(logs));
+  studyHours.value=;
+  renderLogs();
+});
+renderLogs();
+
+document.querySelectorAll(nav a).forEach(a=>{
+  a.addEventListener(click,e=>{
+    e.preventDefault();
+    const id=a.getAttribute(href).slice(1);
+    const el=document.getElementById(id);
+    if(el) el.scrollIntoView({behavior:smooth,block:start});
+  });
+});
+</script>
+</body>
+</html
